@@ -1,0 +1,214 @@
+{
+  "episodes_compared": 100,
+  "selected_orders": 300,
+  "different_verdicts_early_vs_late": 0,
+  "later_minus_earlier_steps": {
+    "2": 28,
+    "4": 34,
+    "6": 38
+  },
+  "groups": [
+    {
+      "object_count": "all",
+      "variant": "control",
+      "n": 100,
+      "accepted": 100,
+      "rejected": 0,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.03699349820698568
+      ],
+      "done_step_min": 6,
+      "done_step_median": 8.0,
+      "done_step_max": 10,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "5",
+      "variant": "control",
+      "n": 38,
+      "accepted": 38,
+      "rejected": 0,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.09180986822558396
+      ],
+      "done_step_min": 10,
+      "done_step_median": 10.0,
+      "done_step_max": 10,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "all",
+      "variant": "early_swap",
+      "n": 100,
+      "accepted": 0,
+      "rejected": 100,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.03699349820698568
+      ],
+      "done_step_min": 2,
+      "done_step_median": 2.0,
+      "done_step_max": 2,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "5",
+      "variant": "early_swap",
+      "n": 38,
+      "accepted": 0,
+      "rejected": 38,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.09180986822558396
+      ],
+      "done_step_min": 2,
+      "done_step_median": 2.0,
+      "done_step_max": 2,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "all",
+      "variant": "late_swap",
+      "n": 100,
+      "accepted": 0,
+      "rejected": 100,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.03699349820698568
+      ],
+      "done_step_min": 4,
+      "done_step_median": 6.0,
+      "done_step_max": 8,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "5",
+      "variant": "late_swap",
+      "n": 38,
+      "accepted": 0,
+      "rejected": 38,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.09180986822558396
+      ],
+      "done_step_min": 8,
+      "done_step_median": 8.0,
+      "done_step_max": 8,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "3",
+      "variant": "control",
+      "n": 28,
+      "accepted": 28,
+      "rejected": 0,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.12064330476584562
+      ],
+      "done_step_min": 6,
+      "done_step_median": 6.0,
+      "done_step_max": 6,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "3",
+      "variant": "early_swap",
+      "n": 28,
+      "accepted": 0,
+      "rejected": 28,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.12064330476584562
+      ],
+      "done_step_min": 2,
+      "done_step_median": 2.0,
+      "done_step_max": 2,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "3",
+      "variant": "late_swap",
+      "n": 28,
+      "accepted": 0,
+      "rejected": 28,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.12064330476584562
+      ],
+      "done_step_min": 4,
+      "done_step_median": 4.0,
+      "done_step_max": 4,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "4",
+      "variant": "control",
+      "n": 34,
+      "accepted": 34,
+      "rejected": 0,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.10151455415332376
+      ],
+      "done_step_min": 8,
+      "done_step_median": 8.0,
+      "done_step_max": 8,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "4",
+      "variant": "early_swap",
+      "n": 34,
+      "accepted": 0,
+      "rejected": 34,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.10151455415332376
+      ],
+      "done_step_min": 2,
+      "done_step_median": 2.0,
+      "done_step_max": 2,
+      "unexpected_done_step": 0
+    },
+    {
+      "object_count": "4",
+      "variant": "late_swap",
+      "n": 34,
+      "accepted": 0,
+      "rejected": 34,
+      "wrong_verdicts": 0,
+      "wrong_verdicts_wilson95": [
+        0.0,
+        0.10151455415332376
+      ],
+      "done_step_min": 6,
+      "done_step_median": 6.0,
+      "done_step_max": 6,
+      "unexpected_done_step": 0
+    }
+  ],
+  "full_audit_config": {
+    "package": "textworld-express==1.1.0",
+    "python": "3.10.19",
+    "game": "sorting",
+    "fold": "test",
+    "first_seed": 0,
+    "last_seed": 99,
+    "envStepLimit": 20,
+    "generateGoldPath": false
+  }
+}
