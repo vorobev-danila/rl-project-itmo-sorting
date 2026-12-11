@@ -12,3 +12,4 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
 py-modules = ["main", "lab3_audit"]
+packages = ["numeric_only_test"]
