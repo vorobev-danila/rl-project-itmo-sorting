@@ -1,0 +1,301 @@
+﻿seed,object_count,variant,id,proposed_order,reference_verdict,environment_verdict,done_step,expected_done_step,terminal_action,terminal_score,terminal_reward
+0,5,control,s000-p043,"[""19ml of aluminum"", ""4l of glass"", ""11l of aluminum"", ""29l of metal"", ""48l of rubber""]",CORRECT,CORRECT,10,10,put 48l of rubber in box,1.0,0.19999999999999996
+0,5,early_swap,s000-p103,"[""4l of glass"", ""19ml of aluminum"", ""11l of aluminum"", ""29l of metal"", ""48l of rubber""]",INCORRECT,INCORRECT,2,2,put 4l of glass in box,-1.0,-1.0
+0,5,late_swap,s000-p044,"[""19ml of aluminum"", ""4l of glass"", ""11l of aluminum"", ""48l of rubber"", ""29l of metal""]",INCORRECT,INCORRECT,8,8,put 48l of rubber in box,-1.0,-1.6
+1,5,control,s001-p050,"[""3ml of brass"", ""18ml of aluminum"", ""31ml of aluminum"", ""6l of aluminum"", ""45l of metal""]",CORRECT,CORRECT,10,10,put 45l of metal in box,1.0,0.19999999999999996
+1,5,early_swap,s001-p008,"[""18ml of aluminum"", ""3ml of brass"", ""31ml of aluminum"", ""6l of aluminum"", ""45l of metal""]",INCORRECT,INCORRECT,2,2,put 18ml of aluminum in box,-1.0,-1.0
+1,5,late_swap,s001-p049,"[""3ml of brass"", ""18ml of aluminum"", ""31ml of aluminum"", ""45l of metal"", ""6l of aluminum""]",INCORRECT,INCORRECT,8,8,put 45l of metal in box,-1.0,-1.6
+2,3,control,s002-p004,"[""30ml of aluminum"", ""5l of rubber"", ""23l of rubber""]",CORRECT,CORRECT,6,6,put 23l of rubber in box,1.0,0.33333333333333337
+2,3,early_swap,s002-p006,"[""5l of rubber"", ""30ml of aluminum"", ""23l of rubber""]",INCORRECT,INCORRECT,2,2,put 5l of rubber in box,-1.0,-1.0
+2,3,late_swap,s002-p003,"[""30ml of aluminum"", ""23l of rubber"", ""5l of rubber""]",INCORRECT,INCORRECT,4,4,put 23l of rubber in box,-1.0,-1.3333333333333333
+3,4,control,s003-p001,"[""25 squashes"", ""36 peas"", ""44 prunes"", ""45 peas""]",CORRECT,CORRECT,8,8,put 45 peas in box,1.0,0.25
+3,4,early_swap,s003-p007,"[""36 peas"", ""25 squashes"", ""44 prunes"", ""45 peas""]",INCORRECT,INCORRECT,2,2,put 36 peas in box,-1.0,-1.0
+3,4,late_swap,s003-p002,"[""25 squashes"", ""36 peas"", ""45 peas"", ""44 prunes""]",INCORRECT,INCORRECT,6,6,put 45 peas in box,-1.0,-1.5
+4,5,control,s004-p033,"[""22ml of glass"", ""40ml of metal"", ""43ml of aluminum"", ""19l of glass"", ""48l of aluminum""]",CORRECT,CORRECT,10,10,put 48l of aluminum in box,1.0,0.19999999999999996
+4,5,early_swap,s004-p057,"[""40ml of metal"", ""22ml of glass"", ""43ml of aluminum"", ""19l of glass"", ""48l of aluminum""]",INCORRECT,INCORRECT,2,2,put 40ml of metal in box,-1.0,-1.0
+4,5,late_swap,s004-p034,"[""22ml of glass"", ""40ml of metal"", ""43ml of aluminum"", ""48l of aluminum"", ""19l of glass""]",INCORRECT,INCORRECT,8,8,put 48l of aluminum in box,-1.0,-1.6
+5,5,control,s005-p001,"[""21 peppers"", ""25 peas"", ""29 peas"", ""33 avocados"", ""38 tomatoes""]",CORRECT,CORRECT,10,10,put 38 tomatoes in box,1.0,0.19999999999999996
+5,5,early_swap,s005-p025,"[""25 peas"", ""21 peppers"", ""29 peas"", ""33 avocados"", ""38 tomatoes""]",INCORRECT,INCORRECT,2,2,put 25 peas in box,-1.0,-1.0
+5,5,late_swap,s005-p002,"[""21 peppers"", ""25 peas"", ""29 peas"", ""38 tomatoes"", ""33 avocados""]",INCORRECT,INCORRECT,8,8,put 38 tomatoes in box,-1.0,-1.6
+6,5,control,s006-p069,"[""25mg of brass"", ""8g of brass"", ""16g of aluminum"", ""10kg of glass"", ""34kg of metal""]",CORRECT,CORRECT,10,10,put 34kg of metal in box,1.0,0.19999999999999996
+6,5,early_swap,s006-p111,"[""8g of brass"", ""25mg of brass"", ""16g of aluminum"", ""10kg of glass"", ""34kg of metal""]",INCORRECT,INCORRECT,2,2,put 8g of brass in box,-1.0,-1.0
+6,5,late_swap,s006-p070,"[""25mg of brass"", ""8g of brass"", ""16g of aluminum"", ""34kg of metal"", ""10kg of glass""]",INCORRECT,INCORRECT,8,8,put 34kg of metal in box,-1.0,-1.6
+7,3,control,s007-p002,"[""12ml of aluminum"", ""23ml of aluminum"", ""17l of aluminum""]",CORRECT,CORRECT,6,6,put 17l of aluminum in box,1.0,0.33333333333333337
+7,3,early_swap,s007-p005,"[""23ml of aluminum"", ""12ml of aluminum"", ""17l of aluminum""]",INCORRECT,INCORRECT,2,2,put 23ml of aluminum in box,-1.0,-1.0
+7,3,late_swap,s007-p001,"[""12ml of aluminum"", ""17l of aluminum"", ""23ml of aluminum""]",INCORRECT,INCORRECT,4,4,put 17l of aluminum in box,-1.0,-1.3333333333333333
+8,4,control,s008-p003,"[""11ml of glass"", ""32ml of metal"", ""31l of metal"", ""40l of brass""]",CORRECT,CORRECT,8,8,put 40l of brass in box,1.0,0.25
+8,4,early_swap,s008-p013,"[""32ml of metal"", ""11ml of glass"", ""31l of metal"", ""40l of brass""]",INCORRECT,INCORRECT,2,2,put 32ml of metal in box,-1.0,-1.0
+8,4,late_swap,s008-p004,"[""11ml of glass"", ""32ml of metal"", ""40l of brass"", ""31l of metal""]",INCORRECT,INCORRECT,6,6,put 40l of brass in box,-1.0,-1.5
+9,5,control,s009-p106,"[""6mg of aluminum"", ""17mg of metal"", ""26mg of brass"", ""3kg of rubber"", ""13kg of glass""]",CORRECT,CORRECT,10,10,put 13kg of glass in box,1.0,0.19999999999999996
+9,5,early_swap,s009-p046,"[""17mg of metal"", ""6mg of aluminum"", ""26mg of brass"", ""3kg of rubber"", ""13kg of glass""]",INCORRECT,INCORRECT,2,2,put 17mg of metal in box,-1.0,-1.0
+9,5,late_swap,s009-p105,"[""6mg of aluminum"", ""17mg of metal"", ""26mg of brass"", ""13kg of glass"", ""3kg of rubber""]",INCORRECT,INCORRECT,8,8,put 13kg of glass in box,-1.0,-1.6
+10,3,control,s010-p005,"[""9 tomatoes"", ""15 avocados"", ""49 tomatoes""]",CORRECT,CORRECT,6,6,put 49 tomatoes in box,1.0,0.33333333333333337
+10,3,early_swap,s010-p002,"[""15 avocados"", ""9 tomatoes"", ""49 tomatoes""]",INCORRECT,INCORRECT,2,2,put 15 avocados in box,-1.0,-1.0
+10,3,late_swap,s010-p006,"[""9 tomatoes"", ""49 tomatoes"", ""15 avocados""]",INCORRECT,INCORRECT,4,4,put 49 tomatoes in box,-1.0,-1.3333333333333333
+11,5,control,s011-p031,"[""28mm of rubber"", ""33mm of brass"", ""25m of glass"", ""45m of metal"", ""48m of rubber""]",CORRECT,CORRECT,10,10,put 48m of rubber in box,1.0,0.19999999999999996
+11,5,early_swap,s011-p055,"[""33mm of brass"", ""28mm of rubber"", ""25m of glass"", ""45m of metal"", ""48m of rubber""]",INCORRECT,INCORRECT,2,2,put 33mm of brass in box,-1.0,-1.0
+11,5,late_swap,s011-p032,"[""28mm of rubber"", ""33mm of brass"", ""25m of glass"", ""48m of rubber"", ""45m of metal""]",INCORRECT,INCORRECT,8,8,put 48m of rubber in box,-1.0,-1.6
+12,5,control,s012-p049,"[""2mm of brass"", ""1cm of aluminum"", ""21cm of glass"", ""4m of glass"", ""7m of brass""]",CORRECT,CORRECT,10,10,put 7m of brass in box,1.0,0.19999999999999996
+12,5,early_swap,s012-p007,"[""1cm of aluminum"", ""2mm of brass"", ""21cm of glass"", ""4m of glass"", ""7m of brass""]",INCORRECT,INCORRECT,2,2,put 1cm of aluminum in box,-1.0,-1.0
+12,5,late_swap,s012-p050,"[""2mm of brass"", ""1cm of aluminum"", ""21cm of glass"", ""7m of brass"", ""4m of glass""]",INCORRECT,INCORRECT,8,8,put 7m of brass in box,-1.0,-1.6
+13,4,control,s013-p022,"[""4mg of glass"", ""41mg of rubber"", ""42g of rubber"", ""17kg of brass""]",CORRECT,CORRECT,8,8,put 17kg of brass in box,1.0,0.25
+13,4,early_swap,s013-p012,"[""41mg of rubber"", ""4mg of glass"", ""42g of rubber"", ""17kg of brass""]",INCORRECT,INCORRECT,2,2,put 41mg of rubber in box,-1.0,-1.0
+13,4,late_swap,s013-p021,"[""4mg of glass"", ""41mg of rubber"", ""17kg of brass"", ""42g of rubber""]",INCORRECT,INCORRECT,6,6,put 17kg of brass in box,-1.0,-1.5
+14,5,control,s014-p052,"[""23mm of brass"", ""13cm of brass"", ""27cm of brass"", ""49cm of glass"", ""20m of glass""]",CORRECT,CORRECT,10,10,put 20m of glass in box,1.0,0.19999999999999996
+14,5,early_swap,s014-p010,"[""13cm of brass"", ""23mm of brass"", ""27cm of brass"", ""49cm of glass"", ""20m of glass""]",INCORRECT,INCORRECT,2,2,put 13cm of brass in box,-1.0,-1.0
+14,5,late_swap,s014-p051,"[""23mm of brass"", ""13cm of brass"", ""27cm of brass"", ""20m of glass"", ""49cm of glass""]",INCORRECT,INCORRECT,8,8,put 20m of glass in box,-1.0,-1.6
+15,5,control,s015-p005,"[""12mg of brass"", ""16mg of brass"", ""49mg of metal"", ""32g of rubber"", ""39g of brass""]",CORRECT,CORRECT,10,10,put 39g of brass in box,1.0,0.19999999999999996
+15,5,early_swap,s015-p029,"[""16mg of brass"", ""12mg of brass"", ""49mg of metal"", ""32g of rubber"", ""39g of brass""]",INCORRECT,INCORRECT,2,2,put 16mg of brass in box,-1.0,-1.0
+15,5,late_swap,s015-p006,"[""12mg of brass"", ""16mg of brass"", ""49mg of metal"", ""39g of brass"", ""32g of rubber""]",INCORRECT,INCORRECT,8,8,put 39g of brass in box,-1.0,-1.6
+16,4,control,s016-p001,"[""15 avocados"", ""25 tomatoes"", ""30 cabbages"", ""45 squashes""]",CORRECT,CORRECT,8,8,put 45 squashes in box,1.0,0.25
+16,4,early_swap,s016-p007,"[""25 tomatoes"", ""15 avocados"", ""30 cabbages"", ""45 squashes""]",INCORRECT,INCORRECT,2,2,put 25 tomatoes in box,-1.0,-1.0
+16,4,late_swap,s016-p002,"[""15 avocados"", ""25 tomatoes"", ""45 squashes"", ""30 cabbages""]",INCORRECT,INCORRECT,6,6,put 45 squashes in box,-1.0,-1.5
+17,4,control,s017-p010,"[""16ml of metal"", ""33ml of aluminum"", ""35ml of metal"", ""10l of metal""]",CORRECT,CORRECT,8,8,put 10l of metal in box,1.0,0.25
+17,4,early_swap,s017-p016,"[""33ml of aluminum"", ""16ml of metal"", ""35ml of metal"", ""10l of metal""]",INCORRECT,INCORRECT,2,2,put 33ml of aluminum in box,-1.0,-1.0
+17,4,late_swap,s017-p009,"[""16ml of metal"", ""33ml of aluminum"", ""10l of metal"", ""35ml of metal""]",INCORRECT,INCORRECT,6,6,put 10l of metal in box,-1.0,-1.5
+18,4,control,s018-p010,"[""14mm of rubber"", ""47mm of metal"", ""7m of metal"", ""13m of rubber""]",CORRECT,CORRECT,8,8,put 13m of rubber in box,1.0,0.25
+18,4,early_swap,s018-p016,"[""47mm of metal"", ""14mm of rubber"", ""7m of metal"", ""13m of rubber""]",INCORRECT,INCORRECT,2,2,put 47mm of metal in box,-1.0,-1.0
+18,4,late_swap,s018-p009,"[""14mm of rubber"", ""47mm of metal"", ""13m of rubber"", ""7m of metal""]",INCORRECT,INCORRECT,6,6,put 13m of rubber in box,-1.0,-1.5
+19,5,control,s019-p003,"[""14mg of aluminum"", ""44mg of aluminum"", ""5g of rubber"", ""49g of glass"", ""6kg of aluminum""]",CORRECT,CORRECT,10,10,put 6kg of aluminum in box,1.0,0.19999999999999996
+19,5,early_swap,s019-p027,"[""44mg of aluminum"", ""14mg of aluminum"", ""5g of rubber"", ""49g of glass"", ""6kg of aluminum""]",INCORRECT,INCORRECT,2,2,put 44mg of aluminum in box,-1.0,-1.0
+19,5,late_swap,s019-p004,"[""14mg of aluminum"", ""44mg of aluminum"", ""5g of rubber"", ""6kg of aluminum"", ""49g of glass""]",INCORRECT,INCORRECT,8,8,put 6kg of aluminum in box,-1.0,-1.6
+20,4,control,s020-p004,"[""14cm of glass"", ""32cm of aluminum"", ""36cm of aluminum"", ""22m of metal""]",CORRECT,CORRECT,8,8,put 22m of metal in box,1.0,0.25
+20,4,early_swap,s020-p014,"[""32cm of aluminum"", ""14cm of glass"", ""36cm of aluminum"", ""22m of metal""]",INCORRECT,INCORRECT,2,2,put 32cm of aluminum in box,-1.0,-1.0
+20,4,late_swap,s020-p003,"[""14cm of glass"", ""32cm of aluminum"", ""22m of metal"", ""36cm of aluminum""]",INCORRECT,INCORRECT,6,6,put 22m of metal in box,-1.0,-1.5
+21,4,control,s021-p019,"[""6g of rubber"", ""30kg of brass"", ""39kg of aluminum"", ""44kg of glass""]",CORRECT,CORRECT,8,8,put 44kg of glass in box,1.0,0.25
+21,4,early_swap,s021-p005,"[""30kg of brass"", ""6g of rubber"", ""39kg of aluminum"", ""44kg of glass""]",INCORRECT,INCORRECT,2,2,put 30kg of brass in box,-1.0,-1.0
+21,4,late_swap,s021-p020,"[""6g of rubber"", ""30kg of brass"", ""44kg of glass"", ""39kg of aluminum""]",INCORRECT,INCORRECT,6,6,put 44kg of glass in box,-1.0,-1.5
+22,5,control,s022-p002,"[""1mg of glass"", ""24mg of rubber"", ""31g of rubber"", ""43g of glass"", ""35kg of aluminum""]",CORRECT,CORRECT,10,10,put 35kg of aluminum in box,1.0,0.19999999999999996
+22,5,early_swap,s022-p026,"[""24mg of rubber"", ""1mg of glass"", ""31g of rubber"", ""43g of glass"", ""35kg of aluminum""]",INCORRECT,INCORRECT,2,2,put 24mg of rubber in box,-1.0,-1.0
+22,5,late_swap,s022-p001,"[""1mg of glass"", ""24mg of rubber"", ""31g of rubber"", ""35kg of aluminum"", ""43g of glass""]",INCORRECT,INCORRECT,8,8,put 35kg of aluminum in box,-1.0,-1.6
+23,5,control,s023-p010,"[""16mg of brass"", ""3g of metal"", ""40g of brass"", ""46g of rubber"", ""18kg of aluminum""]",CORRECT,CORRECT,10,10,put 18kg of aluminum in box,1.0,0.19999999999999996
+23,5,early_swap,s023-p052,"[""3g of metal"", ""16mg of brass"", ""40g of brass"", ""46g of rubber"", ""18kg of aluminum""]",INCORRECT,INCORRECT,2,2,put 3g of metal in box,-1.0,-1.0
+23,5,late_swap,s023-p009,"[""16mg of brass"", ""3g of metal"", ""40g of brass"", ""18kg of aluminum"", ""46g of rubber""]",INCORRECT,INCORRECT,8,8,put 18kg of aluminum in box,-1.0,-1.6
+24,4,control,s024-p017,"[""4ml of glass"", ""7ml of metal"", ""15ml of metal"", ""17ml of metal""]",CORRECT,CORRECT,8,8,put 17ml of metal in box,1.0,0.25
+24,4,early_swap,s024-p023,"[""7ml of metal"", ""4ml of glass"", ""15ml of metal"", ""17ml of metal""]",INCORRECT,INCORRECT,2,2,put 7ml of metal in box,-1.0,-1.0
+24,4,late_swap,s024-p018,"[""4ml of glass"", ""7ml of metal"", ""17ml of metal"", ""15ml of metal""]",INCORRECT,INCORRECT,6,6,put 17ml of metal in box,-1.0,-1.5
+25,3,control,s025-p001,"[""26mg of brass"", ""34kg of brass"", ""43kg of brass""]",CORRECT,CORRECT,6,6,put 43kg of brass in box,1.0,0.33333333333333337
+25,3,early_swap,s025-p003,"[""34kg of brass"", ""26mg of brass"", ""43kg of brass""]",INCORRECT,INCORRECT,2,2,put 34kg of brass in box,-1.0,-1.0
+25,3,late_swap,s025-p002,"[""26mg of brass"", ""43kg of brass"", ""34kg of brass""]",INCORRECT,INCORRECT,4,4,put 43kg of brass in box,-1.0,-1.3333333333333333
+26,5,control,s026-p001,"[""16cm of metal"", ""22cm of metal"", ""25cm of aluminum"", ""32cm of brass"", ""34cm of glass""]",CORRECT,CORRECT,10,10,put 34cm of glass in box,1.0,0.19999999999999996
+26,5,early_swap,s026-p025,"[""22cm of metal"", ""16cm of metal"", ""25cm of aluminum"", ""32cm of brass"", ""34cm of glass""]",INCORRECT,INCORRECT,2,2,put 22cm of metal in box,-1.0,-1.0
+26,5,late_swap,s026-p002,"[""16cm of metal"", ""22cm of metal"", ""25cm of aluminum"", ""34cm of glass"", ""32cm of brass""]",INCORRECT,INCORRECT,8,8,put 34cm of glass in box,-1.0,-1.6
+27,4,control,s027-p010,"[""14mm of metal"", ""26mm of rubber"", ""28cm of metal"", ""12m of metal""]",CORRECT,CORRECT,8,8,put 12m of metal in box,1.0,0.25
+27,4,early_swap,s027-p016,"[""26mm of rubber"", ""14mm of metal"", ""28cm of metal"", ""12m of metal""]",INCORRECT,INCORRECT,2,2,put 26mm of rubber in box,-1.0,-1.0
+27,4,late_swap,s027-p009,"[""14mm of metal"", ""26mm of rubber"", ""12m of metal"", ""28cm of metal""]",INCORRECT,INCORRECT,6,6,put 12m of metal in box,-1.0,-1.5
+28,3,control,s028-p001,"[""11cm of aluminum"", ""17cm of glass"", ""42m of metal""]",CORRECT,CORRECT,6,6,put 42m of metal in box,1.0,0.33333333333333337
+28,3,early_swap,s028-p003,"[""17cm of glass"", ""11cm of aluminum"", ""42m of metal""]",INCORRECT,INCORRECT,2,2,put 17cm of glass in box,-1.0,-1.0
+28,3,late_swap,s028-p002,"[""11cm of aluminum"", ""42m of metal"", ""17cm of glass""]",INCORRECT,INCORRECT,4,4,put 42m of metal in box,-1.0,-1.3333333333333333
+29,4,control,s029-p019,"[""8 eggplants"", ""16 eggplants"", ""26 squashes"", ""35 eggplants""]",CORRECT,CORRECT,8,8,put 35 eggplants in box,1.0,0.25
+29,4,early_swap,s029-p005,"[""16 eggplants"", ""8 eggplants"", ""26 squashes"", ""35 eggplants""]",INCORRECT,INCORRECT,2,2,put 16 eggplants in box,-1.0,-1.0
+29,4,late_swap,s029-p020,"[""8 eggplants"", ""16 eggplants"", ""35 eggplants"", ""26 squashes""]",INCORRECT,INCORRECT,6,6,put 35 eggplants in box,-1.0,-1.5
+30,5,control,s030-p091,"[""3mg of aluminum"", ""6mg of rubber"", ""17mg of glass"", ""21mg of aluminum"", ""38g of metal""]",CORRECT,CORRECT,10,10,put 38g of metal in box,1.0,0.19999999999999996
+30,5,early_swap,s030-p115,"[""6mg of rubber"", ""3mg of aluminum"", ""17mg of glass"", ""21mg of aluminum"", ""38g of metal""]",INCORRECT,INCORRECT,2,2,put 6mg of rubber in box,-1.0,-1.0
+30,5,late_swap,s030-p092,"[""3mg of aluminum"", ""6mg of rubber"", ""17mg of glass"", ""38g of metal"", ""21mg of aluminum""]",INCORRECT,INCORRECT,8,8,put 38g of metal in box,-1.0,-1.6
+31,4,control,s031-p001,"[""14ml of aluminum"", ""25ml of metal"", ""26l of metal"", ""32l of aluminum""]",CORRECT,CORRECT,8,8,put 32l of aluminum in box,1.0,0.25
+31,4,early_swap,s031-p007,"[""25ml of metal"", ""14ml of aluminum"", ""26l of metal"", ""32l of aluminum""]",INCORRECT,INCORRECT,2,2,put 25ml of metal in box,-1.0,-1.0
+31,4,late_swap,s031-p002,"[""14ml of aluminum"", ""25ml of metal"", ""32l of aluminum"", ""26l of metal""]",INCORRECT,INCORRECT,6,6,put 32l of aluminum in box,-1.0,-1.5
+32,5,control,s032-p047,"[""23mg of metal"", ""49mg of glass"", ""44g of brass"", ""20kg of aluminum"", ""34kg of aluminum""]",CORRECT,CORRECT,10,10,put 34kg of aluminum in box,1.0,0.19999999999999996
+32,5,early_swap,s032-p107,"[""49mg of glass"", ""23mg of metal"", ""44g of brass"", ""20kg of aluminum"", ""34kg of aluminum""]",INCORRECT,INCORRECT,2,2,put 49mg of glass in box,-1.0,-1.0
+32,5,late_swap,s032-p048,"[""23mg of metal"", ""49mg of glass"", ""44g of brass"", ""34kg of aluminum"", ""20kg of aluminum""]",INCORRECT,INCORRECT,8,8,put 34kg of aluminum in box,-1.0,-1.6
+33,3,control,s033-p001,"[""12 eggplants"", ""30 prunes"", ""43 avocados""]",CORRECT,CORRECT,6,6,put 43 avocados in box,1.0,0.33333333333333337
+33,3,early_swap,s033-p003,"[""30 prunes"", ""12 eggplants"", ""43 avocados""]",INCORRECT,INCORRECT,2,2,put 30 prunes in box,-1.0,-1.0
+33,3,late_swap,s033-p002,"[""12 eggplants"", ""43 avocados"", ""30 prunes""]",INCORRECT,INCORRECT,4,4,put 43 avocados in box,-1.0,-1.3333333333333333
+34,5,control,s034-p097,"[""5 blueberries"", ""11 avocados"", ""16 peppers"", ""32 eggplants"", ""39 tomatoes""]",CORRECT,CORRECT,10,10,put 39 tomatoes in box,1.0,0.19999999999999996
+34,5,early_swap,s034-p019,"[""11 avocados"", ""5 blueberries"", ""16 peppers"", ""32 eggplants"", ""39 tomatoes""]",INCORRECT,INCORRECT,2,2,put 11 avocados in box,-1.0,-1.0
+34,5,late_swap,s034-p098,"[""5 blueberries"", ""11 avocados"", ""16 peppers"", ""39 tomatoes"", ""32 eggplants""]",INCORRECT,INCORRECT,8,8,put 39 tomatoes in box,-1.0,-1.6
+35,3,control,s035-p001,"[""26 pumpkins"", ""29 peas"", ""30 cabbages""]",CORRECT,CORRECT,6,6,put 30 cabbages in box,1.0,0.33333333333333337
+35,3,early_swap,s035-p003,"[""29 peas"", ""26 pumpkins"", ""30 cabbages""]",INCORRECT,INCORRECT,2,2,put 29 peas in box,-1.0,-1.0
+35,3,late_swap,s035-p002,"[""26 pumpkins"", ""30 cabbages"", ""29 peas""]",INCORRECT,INCORRECT,4,4,put 30 cabbages in box,-1.0,-1.3333333333333333
+36,5,control,s036-p073,"[""50mg of brass"", ""1g of rubber"", ""20g of metal"", ""41g of brass"", ""6kg of metal""]",CORRECT,CORRECT,10,10,put 6kg of metal in box,1.0,0.19999999999999996
+36,5,early_swap,s036-p013,"[""1g of rubber"", ""50mg of brass"", ""20g of metal"", ""41g of brass"", ""6kg of metal""]",INCORRECT,INCORRECT,2,2,put 1g of rubber in box,-1.0,-1.0
+36,5,late_swap,s036-p074,"[""50mg of brass"", ""1g of rubber"", ""20g of metal"", ""6kg of metal"", ""41g of brass""]",INCORRECT,INCORRECT,8,8,put 6kg of metal in box,-1.0,-1.6
+37,3,control,s037-p004,"[""5 pumpkins"", ""7 eggplants"", ""24 peppers""]",CORRECT,CORRECT,6,6,put 24 peppers in box,1.0,0.33333333333333337
+37,3,early_swap,s037-p006,"[""7 eggplants"", ""5 pumpkins"", ""24 peppers""]",INCORRECT,INCORRECT,2,2,put 7 eggplants in box,-1.0,-1.0
+37,3,late_swap,s037-p003,"[""5 pumpkins"", ""24 peppers"", ""7 eggplants""]",INCORRECT,INCORRECT,4,4,put 24 peppers in box,-1.0,-1.3333333333333333
+38,4,control,s038-p010,"[""26mg of brass"", ""39g of brass"", ""8kg of rubber"", ""12kg of aluminum""]",CORRECT,CORRECT,8,8,put 12kg of aluminum in box,1.0,0.25
+38,4,early_swap,s038-p016,"[""39g of brass"", ""26mg of brass"", ""8kg of rubber"", ""12kg of aluminum""]",INCORRECT,INCORRECT,2,2,put 39g of brass in box,-1.0,-1.0
+38,4,late_swap,s038-p009,"[""26mg of brass"", ""39g of brass"", ""12kg of aluminum"", ""8kg of rubber""]",INCORRECT,INCORRECT,6,6,put 12kg of aluminum in box,-1.0,-1.5
+39,4,control,s039-p017,"[""5 avocados"", ""7 tomatoes"", ""31 peppers"", ""37 eggplants""]",CORRECT,CORRECT,8,8,put 37 eggplants in box,1.0,0.25
+39,4,early_swap,s039-p023,"[""7 tomatoes"", ""5 avocados"", ""31 peppers"", ""37 eggplants""]",INCORRECT,INCORRECT,2,2,put 7 tomatoes in box,-1.0,-1.0
+39,4,late_swap,s039-p018,"[""5 avocados"", ""7 tomatoes"", ""37 eggplants"", ""31 peppers""]",INCORRECT,INCORRECT,6,6,put 37 eggplants in box,-1.0,-1.5
+40,3,control,s040-p002,"[""35ml of glass"", ""50ml of glass"", ""39l of glass""]",CORRECT,CORRECT,6,6,put 39l of glass in box,1.0,0.33333333333333337
+40,3,early_swap,s040-p005,"[""50ml of glass"", ""35ml of glass"", ""39l of glass""]",INCORRECT,INCORRECT,2,2,put 50ml of glass in box,-1.0,-1.0
+40,3,late_swap,s040-p001,"[""35ml of glass"", ""39l of glass"", ""50ml of glass""]",INCORRECT,INCORRECT,4,4,put 39l of glass in box,-1.0,-1.3333333333333333
+41,3,control,s041-p004,"[""24mg of metal"", ""8g of brass"", ""13kg of glass""]",CORRECT,CORRECT,6,6,put 13kg of glass in box,1.0,0.33333333333333337
+41,3,early_swap,s041-p006,"[""8g of brass"", ""24mg of metal"", ""13kg of glass""]",INCORRECT,INCORRECT,2,2,put 8g of brass in box,-1.0,-1.0
+41,3,late_swap,s041-p003,"[""24mg of metal"", ""13kg of glass"", ""8g of brass""]",INCORRECT,INCORRECT,4,4,put 13kg of glass in box,-1.0,-1.3333333333333333
+42,5,control,s042-p091,"[""8 cabbages"", ""9 eggplants"", ""34 squashes"", ""43 prunes"", ""48 peas""]",CORRECT,CORRECT,10,10,put 48 peas in box,1.0,0.19999999999999996
+42,5,early_swap,s042-p115,"[""9 eggplants"", ""8 cabbages"", ""34 squashes"", ""43 prunes"", ""48 peas""]",INCORRECT,INCORRECT,2,2,put 9 eggplants in box,-1.0,-1.0
+42,5,late_swap,s042-p092,"[""8 cabbages"", ""9 eggplants"", ""34 squashes"", ""48 peas"", ""43 prunes""]",INCORRECT,INCORRECT,8,8,put 48 peas in box,-1.0,-1.6
+43,5,control,s043-p100,"[""5mm of aluminum"", ""14mm of aluminum"", ""17mm of glass"", ""39cm of rubber"", ""16m of glass""]",CORRECT,CORRECT,10,10,put 16m of glass in box,1.0,0.19999999999999996
+43,5,early_swap,s043-p022,"[""14mm of aluminum"", ""5mm of aluminum"", ""17mm of glass"", ""39cm of rubber"", ""16m of glass""]",INCORRECT,INCORRECT,2,2,put 14mm of aluminum in box,-1.0,-1.0
+43,5,late_swap,s043-p099,"[""5mm of aluminum"", ""14mm of aluminum"", ""17mm of glass"", ""16m of glass"", ""39cm of rubber""]",INCORRECT,INCORRECT,8,8,put 16m of glass in box,-1.0,-1.6
+44,3,control,s044-p006,"[""7ml of brass"", ""23ml of aluminum"", ""1l of aluminum""]",CORRECT,CORRECT,6,6,put 1l of aluminum in box,1.0,0.33333333333333337
+44,3,early_swap,s044-p004,"[""23ml of aluminum"", ""7ml of brass"", ""1l of aluminum""]",INCORRECT,INCORRECT,2,2,put 23ml of aluminum in box,-1.0,-1.0
+44,3,late_swap,s044-p005,"[""7ml of brass"", ""1l of aluminum"", ""23ml of aluminum""]",INCORRECT,INCORRECT,4,4,put 1l of aluminum in box,-1.0,-1.3333333333333333
+45,3,control,s045-p004,"[""20g of metal"", ""23g of metal"", ""10kg of metal""]",CORRECT,CORRECT,6,6,put 10kg of metal in box,1.0,0.33333333333333337
+45,3,early_swap,s045-p006,"[""23g of metal"", ""20g of metal"", ""10kg of metal""]",INCORRECT,INCORRECT,2,2,put 23g of metal in box,-1.0,-1.0
+45,3,late_swap,s045-p003,"[""20g of metal"", ""10kg of metal"", ""23g of metal""]",INCORRECT,INCORRECT,4,4,put 10kg of metal in box,-1.0,-1.3333333333333333
+46,4,control,s046-p001,"[""12ml of metal"", ""17ml of brass"", ""24ml of rubber"", ""47l of aluminum""]",CORRECT,CORRECT,8,8,put 47l of aluminum in box,1.0,0.25
+46,4,early_swap,s046-p007,"[""17ml of brass"", ""12ml of metal"", ""24ml of rubber"", ""47l of aluminum""]",INCORRECT,INCORRECT,2,2,put 17ml of brass in box,-1.0,-1.0
+46,4,late_swap,s046-p002,"[""12ml of metal"", ""17ml of brass"", ""47l of aluminum"", ""24ml of rubber""]",INCORRECT,INCORRECT,6,6,put 47l of aluminum in box,-1.0,-1.5
+47,3,control,s047-p003,"[""3 tomatoes"", ""28 peppers"", ""41 peas""]",CORRECT,CORRECT,6,6,put 41 peas in box,1.0,0.33333333333333337
+47,3,early_swap,s047-p001,"[""28 peppers"", ""3 tomatoes"", ""41 peas""]",INCORRECT,INCORRECT,2,2,put 28 peppers in box,-1.0,-1.0
+47,3,late_swap,s047-p004,"[""3 tomatoes"", ""41 peas"", ""28 peppers""]",INCORRECT,INCORRECT,4,4,put 41 peas in box,-1.0,-1.3333333333333333
+48,5,control,s048-p082,"[""19mg of brass"", ""16g of rubber"", ""17g of rubber"", ""25g of rubber"", ""14kg of metal""]",CORRECT,CORRECT,10,10,put 14kg of metal in box,1.0,0.19999999999999996
+48,5,early_swap,s048-p040,"[""16g of rubber"", ""19mg of brass"", ""17g of rubber"", ""25g of rubber"", ""14kg of metal""]",INCORRECT,INCORRECT,2,2,put 16g of rubber in box,-1.0,-1.0
+48,5,late_swap,s048-p081,"[""19mg of brass"", ""16g of rubber"", ""17g of rubber"", ""14kg of metal"", ""25g of rubber""]",INCORRECT,INCORRECT,8,8,put 14kg of metal in box,-1.0,-1.6
+49,3,control,s049-p004,"[""21cm of metal"", ""42cm of glass"", ""1m of aluminum""]",CORRECT,CORRECT,6,6,put 1m of aluminum in box,1.0,0.33333333333333337
+49,3,early_swap,s049-p006,"[""42cm of glass"", ""21cm of metal"", ""1m of aluminum""]",INCORRECT,INCORRECT,2,2,put 42cm of glass in box,-1.0,-1.0
+49,3,late_swap,s049-p003,"[""21cm of metal"", ""1m of aluminum"", ""42cm of glass""]",INCORRECT,INCORRECT,4,4,put 1m of aluminum in box,-1.0,-1.3333333333333333
+50,4,control,s050-p001,"[""12g of glass"", ""22g of rubber"", ""23g of rubber"", ""41kg of metal""]",CORRECT,CORRECT,8,8,put 41kg of metal in box,1.0,0.25
+50,4,early_swap,s050-p007,"[""22g of rubber"", ""12g of glass"", ""23g of rubber"", ""41kg of metal""]",INCORRECT,INCORRECT,2,2,put 22g of rubber in box,-1.0,-1.0
+50,4,late_swap,s050-p002,"[""12g of glass"", ""22g of rubber"", ""41kg of metal"", ""23g of rubber""]",INCORRECT,INCORRECT,6,6,put 41kg of metal in box,-1.0,-1.5
+51,3,control,s051-p001,"[""14ml of metal"", ""19l of glass"", ""30l of glass""]",CORRECT,CORRECT,6,6,put 30l of glass in box,1.0,0.33333333333333337
+51,3,early_swap,s051-p003,"[""19l of glass"", ""14ml of metal"", ""30l of glass""]",INCORRECT,INCORRECT,2,2,put 19l of glass in box,-1.0,-1.0
+51,3,late_swap,s051-p002,"[""14ml of metal"", ""30l of glass"", ""19l of glass""]",INCORRECT,INCORRECT,4,4,put 30l of glass in box,-1.0,-1.3333333333333333
+52,5,control,s052-p091,"[""5 peas"", ""7 tomatoes"", ""13 tomatoes"", ""33 prunes"", ""41 peppers""]",CORRECT,CORRECT,10,10,put 41 peppers in box,1.0,0.19999999999999996
+52,5,early_swap,s052-p115,"[""7 tomatoes"", ""5 peas"", ""13 tomatoes"", ""33 prunes"", ""41 peppers""]",INCORRECT,INCORRECT,2,2,put 7 tomatoes in box,-1.0,-1.0
+52,5,late_swap,s052-p092,"[""5 peas"", ""7 tomatoes"", ""13 tomatoes"", ""41 peppers"", ""33 prunes""]",INCORRECT,INCORRECT,8,8,put 41 peppers in box,-1.0,-1.6
+53,4,control,s053-p001,"[""11ml of aluminum"", ""22ml of rubber"", ""24ml of brass"", ""37l of metal""]",CORRECT,CORRECT,8,8,put 37l of metal in box,1.0,0.25
+53,4,early_swap,s053-p007,"[""22ml of rubber"", ""11ml of aluminum"", ""24ml of brass"", ""37l of metal""]",INCORRECT,INCORRECT,2,2,put 22ml of rubber in box,-1.0,-1.0
+53,4,late_swap,s053-p002,"[""11ml of aluminum"", ""22ml of rubber"", ""37l of metal"", ""24ml of brass""]",INCORRECT,INCORRECT,6,6,put 37l of metal in box,-1.0,-1.5
+54,3,control,s054-p001,"[""11ml of glass"", ""1l of rubber"", ""21l of metal""]",CORRECT,CORRECT,6,6,put 21l of metal in box,1.0,0.33333333333333337
+54,3,early_swap,s054-p003,"[""1l of rubber"", ""11ml of glass"", ""21l of metal""]",INCORRECT,INCORRECT,2,2,put 1l of rubber in box,-1.0,-1.0
+54,3,late_swap,s054-p002,"[""11ml of glass"", ""21l of metal"", ""1l of rubber""]",INCORRECT,INCORRECT,4,4,put 21l of metal in box,-1.0,-1.3333333333333333
+55,4,control,s055-p009,"[""42ml of brass"", ""47ml of metal"", ""23l of metal"", ""48l of rubber""]",CORRECT,CORRECT,8,8,put 48l of rubber in box,1.0,0.25
+55,4,early_swap,s055-p015,"[""47ml of metal"", ""42ml of brass"", ""23l of metal"", ""48l of rubber""]",INCORRECT,INCORRECT,2,2,put 47ml of metal in box,-1.0,-1.0
+55,4,late_swap,s055-p010,"[""42ml of brass"", ""47ml of metal"", ""48l of rubber"", ""23l of metal""]",INCORRECT,INCORRECT,6,6,put 48l of rubber in box,-1.0,-1.5
+56,5,control,s056-p083,"[""4mg of metal"", ""20mg of glass"", ""50mg of brass"", ""1kg of rubber"", ""38kg of rubber""]",CORRECT,CORRECT,10,10,put 38kg of rubber in box,1.0,0.19999999999999996
+56,5,early_swap,s056-p041,"[""20mg of glass"", ""4mg of metal"", ""50mg of brass"", ""1kg of rubber"", ""38kg of rubber""]",INCORRECT,INCORRECT,2,2,put 20mg of glass in box,-1.0,-1.0
+56,5,late_swap,s056-p084,"[""4mg of metal"", ""20mg of glass"", ""50mg of brass"", ""38kg of rubber"", ""1kg of rubber""]",INCORRECT,INCORRECT,8,8,put 38kg of rubber in box,-1.0,-1.6
+57,4,control,s057-p011,"[""4 avocados"", ""8 eggplants"", ""15 blueberries"", ""50 eggplants""]",CORRECT,CORRECT,8,8,put 50 eggplants in box,1.0,0.25
+57,4,early_swap,s057-p021,"[""8 eggplants"", ""4 avocados"", ""15 blueberries"", ""50 eggplants""]",INCORRECT,INCORRECT,2,2,put 8 eggplants in box,-1.0,-1.0
+57,4,late_swap,s057-p012,"[""4 avocados"", ""8 eggplants"", ""50 eggplants"", ""15 blueberries""]",INCORRECT,INCORRECT,6,6,put 50 eggplants in box,-1.0,-1.5
+58,3,control,s058-p005,"[""5 peas"", ""12 cabbages"", ""49 peppers""]",CORRECT,CORRECT,6,6,put 49 peppers in box,1.0,0.33333333333333337
+58,3,early_swap,s058-p002,"[""12 cabbages"", ""5 peas"", ""49 peppers""]",INCORRECT,INCORRECT,2,2,put 12 cabbages in box,-1.0,-1.0
+58,3,late_swap,s058-p006,"[""5 peas"", ""49 peppers"", ""12 cabbages""]",INCORRECT,INCORRECT,4,4,put 49 peppers in box,-1.0,-1.3333333333333333
+59,4,control,s059-p005,"[""27mg of metal"", ""50mg of aluminum"", ""2g of glass"", ""36g of aluminum""]",CORRECT,CORRECT,8,8,put 36g of aluminum in box,1.0,0.25
+59,4,early_swap,s059-p019,"[""50mg of aluminum"", ""27mg of metal"", ""2g of glass"", ""36g of aluminum""]",INCORRECT,INCORRECT,2,2,put 50mg of aluminum in box,-1.0,-1.0
+59,4,late_swap,s059-p006,"[""27mg of metal"", ""50mg of aluminum"", ""36g of aluminum"", ""2g of glass""]",INCORRECT,INCORRECT,6,6,put 36g of aluminum in box,-1.0,-1.5
+60,4,control,s060-p004,"[""1 tomato"", ""6 pumpkins"", ""7 peas"", ""24 cabbages""]",CORRECT,CORRECT,8,8,put 24 cabbages in box,1.0,0.25
+60,4,early_swap,s060-p014,"[""6 pumpkins"", ""1 tomato"", ""7 peas"", ""24 cabbages""]",INCORRECT,INCORRECT,2,2,put 6 pumpkins in box,-1.0,-1.0
+60,4,late_swap,s060-p003,"[""1 tomato"", ""6 pumpkins"", ""24 cabbages"", ""7 peas""]",INCORRECT,INCORRECT,6,6,put 24 cabbages in box,-1.0,-1.5
+61,4,control,s061-p018,"[""5ml of glass"", ""7ml of rubber"", ""22ml of glass"", ""14l of brass""]",CORRECT,CORRECT,8,8,put 14l of brass in box,1.0,0.25
+61,4,early_swap,s061-p024,"[""7ml of rubber"", ""5ml of glass"", ""22ml of glass"", ""14l of brass""]",INCORRECT,INCORRECT,2,2,put 7ml of rubber in box,-1.0,-1.0
+61,4,late_swap,s061-p017,"[""5ml of glass"", ""7ml of rubber"", ""14l of brass"", ""22ml of glass""]",INCORRECT,INCORRECT,6,6,put 14l of brass in box,-1.0,-1.5
+62,3,control,s062-p005,"[""7mm of glass"", ""11mm of rubber"", ""22mm of glass""]",CORRECT,CORRECT,6,6,put 22mm of glass in box,1.0,0.33333333333333337
+62,3,early_swap,s062-p002,"[""11mm of rubber"", ""7mm of glass"", ""22mm of glass""]",INCORRECT,INCORRECT,2,2,put 11mm of rubber in box,-1.0,-1.0
+62,3,late_swap,s062-p006,"[""7mm of glass"", ""22mm of glass"", ""11mm of rubber""]",INCORRECT,INCORRECT,4,4,put 22mm of glass in box,-1.0,-1.3333333333333333
+63,5,control,s063-p049,"[""21mm of glass"", ""10cm of glass"", ""16m of brass"", ""24m of rubber"", ""47m of aluminum""]",CORRECT,CORRECT,10,10,put 47m of aluminum in box,1.0,0.19999999999999996
+63,5,early_swap,s063-p007,"[""10cm of glass"", ""21mm of glass"", ""16m of brass"", ""24m of rubber"", ""47m of aluminum""]",INCORRECT,INCORRECT,2,2,put 10cm of glass in box,-1.0,-1.0
+63,5,late_swap,s063-p050,"[""21mm of glass"", ""10cm of glass"", ""16m of brass"", ""47m of aluminum"", ""24m of rubber""]",INCORRECT,INCORRECT,8,8,put 47m of aluminum in box,-1.0,-1.6
+64,5,control,s064-p031,"[""17mm of glass"", ""32mm of metal"", ""13cm of glass"", ""36cm of glass"", ""8m of glass""]",CORRECT,CORRECT,10,10,put 8m of glass in box,1.0,0.19999999999999996
+64,5,early_swap,s064-p055,"[""32mm of metal"", ""17mm of glass"", ""13cm of glass"", ""36cm of glass"", ""8m of glass""]",INCORRECT,INCORRECT,2,2,put 32mm of metal in box,-1.0,-1.0
+64,5,late_swap,s064-p032,"[""17mm of glass"", ""32mm of metal"", ""13cm of glass"", ""8m of glass"", ""36cm of glass""]",INCORRECT,INCORRECT,8,8,put 8m of glass in box,-1.0,-1.6
+65,5,control,s065-p050,"[""26mg of glass"", ""20g of metal"", ""24g of rubber"", ""50g of rubber"", ""42kg of brass""]",CORRECT,CORRECT,10,10,put 42kg of brass in box,1.0,0.19999999999999996
+65,5,early_swap,s065-p008,"[""20g of metal"", ""26mg of glass"", ""24g of rubber"", ""50g of rubber"", ""42kg of brass""]",INCORRECT,INCORRECT,2,2,put 20g of metal in box,-1.0,-1.0
+65,5,late_swap,s065-p049,"[""26mg of glass"", ""20g of metal"", ""24g of rubber"", ""42kg of brass"", ""50g of rubber""]",INCORRECT,INCORRECT,8,8,put 42kg of brass in box,-1.0,-1.6
+66,3,control,s066-p002,"[""11mg of rubber"", ""6g of aluminum"", ""29kg of rubber""]",CORRECT,CORRECT,6,6,put 29kg of rubber in box,1.0,0.33333333333333337
+66,3,early_swap,s066-p005,"[""6g of aluminum"", ""11mg of rubber"", ""29kg of rubber""]",INCORRECT,INCORRECT,2,2,put 6g of aluminum in box,-1.0,-1.0
+66,3,late_swap,s066-p001,"[""11mg of rubber"", ""29kg of rubber"", ""6g of aluminum""]",INCORRECT,INCORRECT,4,4,put 29kg of rubber in box,-1.0,-1.3333333333333333
+67,5,control,s067-p001,"[""1cm of aluminum"", ""28mm of aluminum"", ""32mm of rubber"", ""33cm of aluminum"", ""42cm of rubber""]",CORRECT,CORRECT,10,10,put 42cm of rubber in box,1.0,0.19999999999999996
+67,5,early_swap,s067-p025,"[""28mm of aluminum"", ""1cm of aluminum"", ""32mm of rubber"", ""33cm of aluminum"", ""42cm of rubber""]",INCORRECT,INCORRECT,2,2,put 28mm of aluminum in box,-1.0,-1.0
+67,5,late_swap,s067-p002,"[""1cm of aluminum"", ""28mm of aluminum"", ""32mm of rubber"", ""42cm of rubber"", ""33cm of aluminum""]",INCORRECT,INCORRECT,8,8,put 42cm of rubber in box,-1.0,-1.6
+68,3,control,s068-p005,"[""39cm of metal"", ""16m of glass"", ""33m of brass""]",CORRECT,CORRECT,6,6,put 33m of brass in box,1.0,0.33333333333333337
+68,3,early_swap,s068-p002,"[""16m of glass"", ""39cm of metal"", ""33m of brass""]",INCORRECT,INCORRECT,2,2,put 16m of glass in box,-1.0,-1.0
+68,3,late_swap,s068-p006,"[""39cm of metal"", ""33m of brass"", ""16m of glass""]",INCORRECT,INCORRECT,4,4,put 33m of brass in box,-1.0,-1.3333333333333333
+69,4,control,s069-p001,"[""16 blueberries"", ""25 eggplants"", ""27 tomatoes"", ""37 avocados""]",CORRECT,CORRECT,8,8,put 37 avocados in box,1.0,0.25
+69,4,early_swap,s069-p007,"[""25 eggplants"", ""16 blueberries"", ""27 tomatoes"", ""37 avocados""]",INCORRECT,INCORRECT,2,2,put 25 eggplants in box,-1.0,-1.0
+69,4,late_swap,s069-p002,"[""16 blueberries"", ""25 eggplants"", ""37 avocados"", ""27 tomatoes""]",INCORRECT,INCORRECT,6,6,put 37 avocados in box,-1.0,-1.5
+70,5,control,s070-p100,"[""4mm of brass"", ""12mm of rubber"", ""46mm of brass"", ""49cm of aluminum"", ""37m of aluminum""]",CORRECT,CORRECT,10,10,put 37m of aluminum in box,1.0,0.19999999999999996
+70,5,early_swap,s070-p022,"[""12mm of rubber"", ""4mm of brass"", ""46mm of brass"", ""49cm of aluminum"", ""37m of aluminum""]",INCORRECT,INCORRECT,2,2,put 12mm of rubber in box,-1.0,-1.0
+70,5,late_swap,s070-p099,"[""4mm of brass"", ""12mm of rubber"", ""46mm of brass"", ""37m of aluminum"", ""49cm of aluminum""]",INCORRECT,INCORRECT,8,8,put 37m of aluminum in box,-1.0,-1.6
+71,4,control,s071-p007,"[""40ml of glass"", ""14l of metal"", ""42l of metal"", ""47l of aluminum""]",CORRECT,CORRECT,8,8,put 47l of aluminum in box,1.0,0.25
+71,4,early_swap,s071-p001,"[""14l of metal"", ""40ml of glass"", ""42l of metal"", ""47l of aluminum""]",INCORRECT,INCORRECT,2,2,put 14l of metal in box,-1.0,-1.0
+71,4,late_swap,s071-p008,"[""40ml of glass"", ""14l of metal"", ""47l of aluminum"", ""42l of metal""]",INCORRECT,INCORRECT,6,6,put 47l of aluminum in box,-1.0,-1.5
+72,3,control,s072-p002,"[""25ml of rubber"", ""46ml of aluminum"", ""35l of metal""]",CORRECT,CORRECT,6,6,put 35l of metal in box,1.0,0.33333333333333337
+72,3,early_swap,s072-p005,"[""46ml of aluminum"", ""25ml of rubber"", ""35l of metal""]",INCORRECT,INCORRECT,2,2,put 46ml of aluminum in box,-1.0,-1.0
+72,3,late_swap,s072-p001,"[""25ml of rubber"", ""35l of metal"", ""46ml of aluminum""]",INCORRECT,INCORRECT,4,4,put 35l of metal in box,-1.0,-1.3333333333333333
+73,5,control,s073-p020,"[""10mg of metal"", ""47mg of brass"", ""17g of glass"", ""39g of metal"", ""29kg of rubber""]",CORRECT,CORRECT,10,10,put 29kg of rubber in box,1.0,0.19999999999999996
+73,5,early_swap,s073-p098,"[""47mg of brass"", ""10mg of metal"", ""17g of glass"", ""39g of metal"", ""29kg of rubber""]",INCORRECT,INCORRECT,2,2,put 47mg of brass in box,-1.0,-1.0
+73,5,late_swap,s073-p019,"[""10mg of metal"", ""47mg of brass"", ""17g of glass"", ""29kg of rubber"", ""39g of metal""]",INCORRECT,INCORRECT,8,8,put 29kg of rubber in box,-1.0,-1.6
+74,5,control,s074-p079,"[""40ml of metal"", ""2l of glass"", ""27l of rubber"", ""36l of glass"", ""45l of brass""]",CORRECT,CORRECT,10,10,put 45l of brass in box,1.0,0.19999999999999996
+74,5,early_swap,s074-p037,"[""2l of glass"", ""40ml of metal"", ""27l of rubber"", ""36l of glass"", ""45l of brass""]",INCORRECT,INCORRECT,2,2,put 2l of glass in box,-1.0,-1.0
+74,5,late_swap,s074-p080,"[""40ml of metal"", ""2l of glass"", ""27l of rubber"", ""45l of brass"", ""36l of glass""]",INCORRECT,INCORRECT,8,8,put 45l of brass in box,-1.0,-1.6
+75,4,control,s075-p021,"[""8ml of rubber"", ""38ml of aluminum"", ""21l of brass"", ""48l of rubber""]",CORRECT,CORRECT,8,8,put 48l of rubber in box,1.0,0.25
+75,4,early_swap,s075-p011,"[""38ml of aluminum"", ""8ml of rubber"", ""21l of brass"", ""48l of rubber""]",INCORRECT,INCORRECT,2,2,put 38ml of aluminum in box,-1.0,-1.0
+75,4,late_swap,s075-p022,"[""8ml of rubber"", ""38ml of aluminum"", ""48l of rubber"", ""21l of brass""]",INCORRECT,INCORRECT,6,6,put 48l of rubber in box,-1.0,-1.5
+76,3,control,s076-p001,"[""36cm of aluminum"", ""40cm of brass"", ""4m of glass""]",CORRECT,CORRECT,6,6,put 4m of glass in box,1.0,0.33333333333333337
+76,3,early_swap,s076-p003,"[""40cm of brass"", ""36cm of aluminum"", ""4m of glass""]",INCORRECT,INCORRECT,2,2,put 40cm of brass in box,-1.0,-1.0
+76,3,late_swap,s076-p002,"[""36cm of aluminum"", ""4m of glass"", ""40cm of brass""]",INCORRECT,INCORRECT,4,4,put 4m of glass in box,-1.0,-1.3333333333333333
+77,4,control,s077-p004,"[""16ml of metal"", ""45ml of metal"", ""50ml of rubber"", ""41l of metal""]",CORRECT,CORRECT,8,8,put 41l of metal in box,1.0,0.25
+77,4,early_swap,s077-p014,"[""45ml of metal"", ""16ml of metal"", ""50ml of rubber"", ""41l of metal""]",INCORRECT,INCORRECT,2,2,put 45ml of metal in box,-1.0,-1.0
+77,4,late_swap,s077-p003,"[""16ml of metal"", ""45ml of metal"", ""41l of metal"", ""50ml of rubber""]",INCORRECT,INCORRECT,6,6,put 41l of metal in box,-1.0,-1.5
+78,4,control,s078-p001,"[""12 avocados"", ""16 cabbages"", ""37 peppers"", ""50 blueberries""]",CORRECT,CORRECT,8,8,put 50 blueberries in box,1.0,0.25
+78,4,early_swap,s078-p007,"[""16 cabbages"", ""12 avocados"", ""37 peppers"", ""50 blueberries""]",INCORRECT,INCORRECT,2,2,put 16 cabbages in box,-1.0,-1.0
+78,4,late_swap,s078-p002,"[""12 avocados"", ""16 cabbages"", ""50 blueberries"", ""37 peppers""]",INCORRECT,INCORRECT,6,6,put 50 blueberries in box,-1.0,-1.5
+79,5,control,s079-p037,"[""21mm of glass"", ""42mm of metal"", ""17cm of rubber"", ""22cm of brass"", ""50m of metal""]",CORRECT,CORRECT,10,10,put 50m of metal in box,1.0,0.19999999999999996
+79,5,early_swap,s079-p079,"[""42mm of metal"", ""21mm of glass"", ""17cm of rubber"", ""22cm of brass"", ""50m of metal""]",INCORRECT,INCORRECT,2,2,put 42mm of metal in box,-1.0,-1.0
+79,5,late_swap,s079-p038,"[""21mm of glass"", ""42mm of metal"", ""17cm of rubber"", ""50m of metal"", ""22cm of brass""]",INCORRECT,INCORRECT,8,8,put 50m of metal in box,-1.0,-1.6
+80,3,control,s080-p002,"[""20mg of rubber"", ""34mg of metal"", ""22g of rubber""]",CORRECT,CORRECT,6,6,put 22g of rubber in box,1.0,0.33333333333333337
+80,3,early_swap,s080-p005,"[""34mg of metal"", ""20mg of rubber"", ""22g of rubber""]",INCORRECT,INCORRECT,2,2,put 34mg of metal in box,-1.0,-1.0
+80,3,late_swap,s080-p001,"[""20mg of rubber"", ""22g of rubber"", ""34mg of metal""]",INCORRECT,INCORRECT,4,4,put 22g of rubber in box,-1.0,-1.3333333333333333
+81,4,control,s081-p017,"[""23mg of aluminum"", ""32g of aluminum"", ""11kg of aluminum"", ""16kg of glass""]",CORRECT,CORRECT,8,8,put 16kg of glass in box,1.0,0.25
+81,4,early_swap,s081-p023,"[""32g of aluminum"", ""23mg of aluminum"", ""11kg of aluminum"", ""16kg of glass""]",INCORRECT,INCORRECT,2,2,put 32g of aluminum in box,-1.0,-1.0
+81,4,late_swap,s081-p018,"[""23mg of aluminum"", ""32g of aluminum"", ""16kg of glass"", ""11kg of aluminum""]",INCORRECT,INCORRECT,6,6,put 16kg of glass in box,-1.0,-1.5
+82,5,control,s082-p007,"[""1 eggplant"", ""4 prunes"", ""24 squashes"", ""44 tomatoes"", ""48 peas""]",CORRECT,CORRECT,10,10,put 48 peas in box,1.0,0.19999999999999996
+82,5,early_swap,s082-p049,"[""4 prunes"", ""1 eggplant"", ""24 squashes"", ""44 tomatoes"", ""48 peas""]",INCORRECT,INCORRECT,2,2,put 4 prunes in box,-1.0,-1.0
+82,5,late_swap,s082-p008,"[""1 eggplant"", ""4 prunes"", ""24 squashes"", ""48 peas"", ""44 tomatoes""]",INCORRECT,INCORRECT,8,8,put 48 peas in box,-1.0,-1.6
+83,4,control,s083-p019,"[""7 squashes"", ""20 pumpkins"", ""26 peppers"", ""29 prunes""]",CORRECT,CORRECT,8,8,put 29 prunes in box,1.0,0.25
+83,4,early_swap,s083-p005,"[""20 pumpkins"", ""7 squashes"", ""26 peppers"", ""29 prunes""]",INCORRECT,INCORRECT,2,2,put 20 pumpkins in box,-1.0,-1.0
+83,4,late_swap,s083-p020,"[""7 squashes"", ""20 pumpkins"", ""29 prunes"", ""26 peppers""]",INCORRECT,INCORRECT,6,6,put 29 prunes in box,-1.0,-1.5
+84,3,control,s084-p004,"[""39mm of glass"", ""46mm of aluminum"", ""12cm of rubber""]",CORRECT,CORRECT,6,6,put 12cm of rubber in box,1.0,0.33333333333333337
+84,3,early_swap,s084-p006,"[""46mm of aluminum"", ""39mm of glass"", ""12cm of rubber""]",INCORRECT,INCORRECT,2,2,put 46mm of aluminum in box,-1.0,-1.0
+84,3,late_swap,s084-p003,"[""39mm of glass"", ""12cm of rubber"", ""46mm of aluminum""]",INCORRECT,INCORRECT,4,4,put 12cm of rubber in box,-1.0,-1.3333333333333333
+85,5,control,s085-p004,"[""13mm of rubber"", ""42cm of metal"", ""45cm of aluminum"", ""4m of rubber"", ""43m of brass""]",CORRECT,CORRECT,10,10,put 43m of brass in box,1.0,0.19999999999999996
+85,5,early_swap,s085-p028,"[""42cm of metal"", ""13mm of rubber"", ""45cm of aluminum"", ""4m of rubber"", ""43m of brass""]",INCORRECT,INCORRECT,2,2,put 42cm of metal in box,-1.0,-1.0
+85,5,late_swap,s085-p003,"[""13mm of rubber"", ""42cm of metal"", ""45cm of aluminum"", ""43m of brass"", ""4m of rubber""]",INCORRECT,INCORRECT,8,8,put 43m of brass in box,-1.0,-1.6
+86,4,control,s086-p008,"[""2ml of glass"", ""14ml of metal"", ""44ml of rubber"", ""35l of metal""]",CORRECT,CORRECT,8,8,put 35l of metal in box,1.0,0.25
+86,4,early_swap,s086-p002,"[""14ml of metal"", ""2ml of glass"", ""44ml of rubber"", ""35l of metal""]",INCORRECT,INCORRECT,2,2,put 14ml of metal in box,-1.0,-1.0
+86,4,late_swap,s086-p007,"[""2ml of glass"", ""14ml of metal"", ""35l of metal"", ""44ml of rubber""]",INCORRECT,INCORRECT,6,6,put 35l of metal in box,-1.0,-1.5
+87,5,control,s087-p003,"[""10mg of glass"", ""17mg of aluminum"", ""49mg of glass"", ""3g of brass"", ""50kg of brass""]",CORRECT,CORRECT,10,10,put 50kg of brass in box,1.0,0.19999999999999996
+87,5,early_swap,s087-p027,"[""17mg of aluminum"", ""10mg of glass"", ""49mg of glass"", ""3g of brass"", ""50kg of brass""]",INCORRECT,INCORRECT,2,2,put 17mg of aluminum in box,-1.0,-1.0
+87,5,late_swap,s087-p004,"[""10mg of glass"", ""17mg of aluminum"", ""49mg of glass"", ""50kg of brass"", ""3g of brass""]",INCORRECT,INCORRECT,8,8,put 50kg of brass in box,-1.0,-1.6
+88,3,control,s088-p004,"[""23ml of glass"", ""34ml of glass"", ""19l of brass""]",CORRECT,CORRECT,6,6,put 19l of brass in box,1.0,0.33333333333333337
+88,3,early_swap,s088-p006,"[""34ml of glass"", ""23ml of glass"", ""19l of brass""]",INCORRECT,INCORRECT,2,2,put 34ml of glass in box,-1.0,-1.0
+88,3,late_swap,s088-p003,"[""23ml of glass"", ""19l of brass"", ""34ml of glass""]",INCORRECT,INCORRECT,4,4,put 19l of brass in box,-1.0,-1.3333333333333333
+89,4,control,s089-p001,"[""11 avocados"", ""14 prunes"", ""36 prunes"", ""49 tomatoes""]",CORRECT,CORRECT,8,8,put 49 tomatoes in box,1.0,0.25
+89,4,early_swap,s089-p007,"[""14 prunes"", ""11 avocados"", ""36 prunes"", ""49 tomatoes""]",INCORRECT,INCORRECT,2,2,put 14 prunes in box,-1.0,-1.0
+89,4,late_swap,s089-p002,"[""11 avocados"", ""14 prunes"", ""49 tomatoes"", ""36 prunes""]",INCORRECT,INCORRECT,6,6,put 49 tomatoes in box,-1.0,-1.5
+90,3,control,s090-p001,"[""21mm of metal"", ""30mm of glass"", ""36m of aluminum""]",CORRECT,CORRECT,6,6,put 36m of aluminum in box,1.0,0.33333333333333337
+90,3,early_swap,s090-p003,"[""30mm of glass"", ""21mm of metal"", ""36m of aluminum""]",INCORRECT,INCORRECT,2,2,put 30mm of glass in box,-1.0,-1.0
+90,3,late_swap,s090-p002,"[""21mm of metal"", ""36m of aluminum"", ""30mm of glass""]",INCORRECT,INCORRECT,4,4,put 36m of aluminum in box,-1.0,-1.3333333333333333
+91,4,control,s091-p009,"[""26mm of metal"", ""35mm of aluminum"", ""14cm of rubber"", ""39cm of metal""]",CORRECT,CORRECT,8,8,put 39cm of metal in box,1.0,0.25
+91,4,early_swap,s091-p015,"[""35mm of aluminum"", ""26mm of metal"", ""14cm of rubber"", ""39cm of metal""]",INCORRECT,INCORRECT,2,2,put 35mm of aluminum in box,-1.0,-1.0
+91,4,late_swap,s091-p010,"[""26mm of metal"", ""35mm of aluminum"", ""39cm of metal"", ""14cm of rubber""]",INCORRECT,INCORRECT,6,6,put 39cm of metal in box,-1.0,-1.5
+92,5,control,s092-p106,"[""47mm of aluminum"", ""25cm of glass"", ""26cm of brass"", ""46cm of rubber"", ""19m of rubber""]",CORRECT,CORRECT,10,10,put 19m of rubber in box,1.0,0.19999999999999996
+92,5,early_swap,s092-p046,"[""25cm of glass"", ""47mm of aluminum"", ""26cm of brass"", ""46cm of rubber"", ""19m of rubber""]",INCORRECT,INCORRECT,2,2,put 25cm of glass in box,-1.0,-1.0
+92,5,late_swap,s092-p105,"[""47mm of aluminum"", ""25cm of glass"", ""26cm of brass"", ""19m of rubber"", ""46cm of rubber""]",INCORRECT,INCORRECT,8,8,put 19m of rubber in box,-1.0,-1.6
+93,5,control,s093-p025,"[""2 prunes"", ""14 pumpkins"", ""25 tomatoes"", ""29 blueberries"", ""39 avocados""]",CORRECT,CORRECT,10,10,put 39 avocados in box,1.0,0.19999999999999996
+93,5,early_swap,s093-p001,"[""14 pumpkins"", ""2 prunes"", ""25 tomatoes"", ""29 blueberries"", ""39 avocados""]",INCORRECT,INCORRECT,2,2,put 14 pumpkins in box,-1.0,-1.0
+93,5,late_swap,s093-p026,"[""2 prunes"", ""14 pumpkins"", ""25 tomatoes"", ""39 avocados"", ""29 blueberries""]",INCORRECT,INCORRECT,8,8,put 39 avocados in box,-1.0,-1.6
+94,4,control,s094-p021,"[""3mm of brass"", ""24mm of brass"", ""23cm of glass"", ""32m of metal""]",CORRECT,CORRECT,8,8,put 32m of metal in box,1.0,0.25
+94,4,early_swap,s094-p011,"[""24mm of brass"", ""3mm of brass"", ""23cm of glass"", ""32m of metal""]",INCORRECT,INCORRECT,2,2,put 24mm of brass in box,-1.0,-1.0
+94,4,late_swap,s094-p022,"[""3mm of brass"", ""24mm of brass"", ""32m of metal"", ""23cm of glass""]",INCORRECT,INCORRECT,6,6,put 32m of metal in box,-1.0,-1.5
+95,5,control,s095-p091,"[""38ml of metal"", ""47ml of aluminum"", ""12l of glass"", ""14l of metal"", ""35l of brass""]",CORRECT,CORRECT,10,10,put 35l of brass in box,1.0,0.19999999999999996
+95,5,early_swap,s095-p115,"[""47ml of aluminum"", ""38ml of metal"", ""12l of glass"", ""14l of metal"", ""35l of brass""]",INCORRECT,INCORRECT,2,2,put 47ml of aluminum in box,-1.0,-1.0
+95,5,late_swap,s095-p092,"[""38ml of metal"", ""47ml of aluminum"", ""12l of glass"", ""35l of brass"", ""14l of metal""]",INCORRECT,INCORRECT,8,8,put 35l of brass in box,-1.0,-1.6
+96,5,control,s096-p004,"[""11mm of brass"", ""18mm of brass"", ""2m of glass"", ""9m of aluminum"", ""26m of glass""]",CORRECT,CORRECT,10,10,put 26m of glass in box,1.0,0.19999999999999996
+96,5,early_swap,s096-p028,"[""18mm of brass"", ""11mm of brass"", ""2m of glass"", ""9m of aluminum"", ""26m of glass""]",INCORRECT,INCORRECT,2,2,put 18mm of brass in box,-1.0,-1.0
+96,5,late_swap,s096-p003,"[""11mm of brass"", ""18mm of brass"", ""2m of glass"", ""26m of glass"", ""9m of aluminum""]",INCORRECT,INCORRECT,8,8,put 26m of glass in box,-1.0,-1.6
+97,3,control,s097-p005,"[""7 prunes"", ""25 squashes"", ""38 squashes""]",CORRECT,CORRECT,6,6,put 38 squashes in box,1.0,0.33333333333333337
+97,3,early_swap,s097-p002,"[""25 squashes"", ""7 prunes"", ""38 squashes""]",INCORRECT,INCORRECT,2,2,put 25 squashes in box,-1.0,-1.0
+97,3,late_swap,s097-p006,"[""7 prunes"", ""38 squashes"", ""25 squashes""]",INCORRECT,INCORRECT,4,4,put 38 squashes in box,-1.0,-1.3333333333333333
+98,4,control,s098-p001,"[""19 avocados"", ""25 peppers"", ""30 blueberries"", ""39 cabbages""]",CORRECT,CORRECT,8,8,put 39 cabbages in box,1.0,0.25
+98,4,early_swap,s098-p007,"[""25 peppers"", ""19 avocados"", ""30 blueberries"", ""39 cabbages""]",INCORRECT,INCORRECT,2,2,put 25 peppers in box,-1.0,-1.0
+98,4,late_swap,s098-p002,"[""19 avocados"", ""25 peppers"", ""39 cabbages"", ""30 blueberries""]",INCORRECT,INCORRECT,6,6,put 39 cabbages in box,-1.0,-1.5
+99,3,control,s099-p001,"[""16 avocados"", ""19 tomatoes"", ""48 squashes""]",CORRECT,CORRECT,6,6,put 48 squashes in box,1.0,0.33333333333333337
+99,3,early_swap,s099-p003,"[""19 tomatoes"", ""16 avocados"", ""48 squashes""]",INCORRECT,INCORRECT,2,2,put 19 tomatoes in box,-1.0,-1.0
+99,3,late_swap,s099-p002,"[""16 avocados"", ""48 squashes"", ""19 tomatoes""]",INCORRECT,INCORRECT,4,4,put 48 squashes in box,-1.0,-1.3333333333333333
