@@ -1,0 +1,22 @@
+{
+  "full_audit": {
+    "episodes": 100,
+    "N": 5544,
+    "TP": 100,
+    "TN": 5444,
+    "FP": 0,
+    "FN": 0
+  },
+  "p3_results_reproduced": true,
+  "numeric_only_live_cross_check": {
+    "challenges": 61,
+    "controls": 61,
+    "false_accepts": 0,
+    "false_rejects": 0
+  },
+  "error_position_cases_verified": 300,
+  "manual_review_sample_automatically_checked": 33,
+  "manual_review_status_counts": {
+    "pending": 33
+  }
+}

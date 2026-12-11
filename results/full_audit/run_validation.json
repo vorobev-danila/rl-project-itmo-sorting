@@ -1,0 +1,19 @@
+{
+  "java": "Temurin 8u514-b01",
+  "os": "Windows",
+  "device": "CPU",
+  "audit_run_seconds": [
+    6.476784400000042,
+    6.793473100000028
+  ],
+  "repeat_peak_python_plus_child_rss_mib": 357.9,
+  "memory_sample_period_seconds": 0.025,
+  "raw_file_sha256": {
+    "episodes.jsonl": "cc72dc90a3c4cb34d5b0dc2d6e9563e7c54009d0dcce31a89df8139e2b911b9f",
+    "permutations.csv": "e1f03df34545fb5e43cbb81e267990c575d1e3e36f1927b745c4fafde5a7f112",
+    "traces.csv": "6be89cc18f468ec0e6335de5296d40098f11a89d1decfd63b26296771263f4c5"
+  },
+  "raw_files_identical_across_two_runs": true,
+  "numeric_plan_verdicts_traces_match_committed_run": true,
+  "error_position_cases_match_committed_run": true
+}
