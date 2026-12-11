@@ -1,0 +1,136 @@
+{
+  "group": "core",
+  "object_count": 20,
+  "method": {
+    "confidence_level": 0.95,
+    "human_agreement_interval": "percentile_bootstrap_by_object",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 7,
+    "versus_majority_interval": "wilson"
+  },
+  "primary": {
+    "annotators": [
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "human_agreement": {
+      "pairwise_agreement": {
+        "matches": 42,
+        "n": 60,
+        "estimate": 0.7,
+        "ci95": [
+          0.5666666666666667,
+          0.8333333333333334
+        ]
+      },
+      "krippendorff_alpha": {
+        "estimate": 0.40934371523915447,
+        "ci95": [
+          0.09870740305522907,
+          0.6718576195773082
+        ],
+        "defined_bootstrap_samples": 10000
+      }
+    },
+    "majority": {
+      "n": 20,
+      "tie_ids": []
+    },
+    "versus_majority": {
+      "sorting": {
+        "matches": 20,
+        "n": 20,
+        "estimate": 1.0,
+        "ci95": [
+          0.8388748419471806,
+          1.0
+        ],
+        "mismatched_ids": []
+      },
+      "numeric_only": {
+        "matches": 11,
+        "n": 20,
+        "estimate": 0.55,
+        "ci95": [
+          0.3420853424503424,
+          0.7418021417443758
+        ],
+        "mismatched_ids": [
+          "K02-S001",
+          "K02-S005",
+          "K02-S008",
+          "K02-S009",
+          "K02-S012",
+          "K02-S013",
+          "K02-S015",
+          "K02-S017",
+          "K02-S019"
+        ]
+      }
+    }
+  },
+  "including_a4": {
+    "annotators": [
+      "A1",
+      "A2",
+      "A3",
+      "A4"
+    ],
+    "human_agreement": {
+      "pairwise_agreement": {
+        "matches": 93,
+        "n": 120,
+        "estimate": 0.775,
+        "ci95": [
+          0.675,
+          0.875
+        ]
+      },
+      "krippendorff_alpha": {
+        "estimate": 0.5553470919324579,
+        "ci95": [
+          0.3087500000000001,
+          0.7529706066291433
+        ],
+        "defined_bootstrap_samples": 10000
+      }
+    },
+    "majority": {
+      "n": 20,
+      "tie_ids": []
+    },
+    "versus_majority": {
+      "sorting": {
+        "matches": 20,
+        "n": 20,
+        "estimate": 1.0,
+        "ci95": [
+          0.8388748419471806,
+          1.0
+        ],
+        "mismatched_ids": []
+      },
+      "numeric_only": {
+        "matches": 11,
+        "n": 20,
+        "estimate": 0.55,
+        "ci95": [
+          0.3420853424503424,
+          0.7418021417443758
+        ],
+        "mismatched_ids": [
+          "K02-S001",
+          "K02-S005",
+          "K02-S008",
+          "K02-S009",
+          "K02-S012",
+          "K02-S013",
+          "K02-S015",
+          "K02-S017",
+          "K02-S019"
+        ]
+      }
+    }
+  }
+}
