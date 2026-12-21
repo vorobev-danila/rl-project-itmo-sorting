@@ -1,0 +1,23 @@
+{
+  "status": "live_environment",
+  "catalog_sha256": "7e3aed2e144e85955d033cb2eefc88197a157fca0b468a0a87c390baf7053be2",
+  "package": "textworld-express==1.1.0",
+  "game": "sorting",
+  "fold": "test",
+  "envStepLimit": 20,
+  "generateGoldPath": false,
+  "stop_at_first_done": true,
+  "tasks_scanned": 100,
+  "permutations_checked": 5544,
+  "tasks_with_challenges": 61,
+  "tasks_without_challenges": 39,
+  "challenge_orders": 61,
+  "challenge_runs": 61,
+  "control_runs": 61,
+  "false_accepts": 0,
+  "false_accept_rate": 0.0,
+  "false_rejects": 0,
+  "false_reject_rate": 0.0,
+  "seeds_with_false_accepts": [],
+  "seeds_with_false_rejects": []
+}

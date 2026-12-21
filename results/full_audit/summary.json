@@ -1,0 +1,536 @@
+{
+  "config": {
+    "package": "textworld-express==1.1.0",
+    "python": "3.12.13",
+    "game": "sorting",
+    "fold": "test",
+    "first_seed": 0,
+    "last_seed": 99,
+    "envStepLimit": 20,
+    "generateGoldPath": false
+  },
+  "overall": {
+    "episodes_run": 100,
+    "episodes_with_ties": 0,
+    "episodes_mixed_dimensions": 0,
+    "permutations_run": 5544,
+    "E": 100,
+    "N": 5544,
+    "TP": 100,
+    "TN": 5444,
+    "FP": 0,
+    "FN": 0,
+    "disagreement_rate": 0.0,
+    "fp_per_permutation": 0.0,
+    "fn_per_permutation": 0.0,
+    "false_negative_rate": 0.0,
+    "false_negative_rate_wilson95": [
+      0.0,
+      0.03699349820698568
+    ],
+    "E_error": 0,
+    "episode_error_rate": 0.0,
+    "episode_error_rate_wilson95": [
+      0.0,
+      0.03699349820698568
+    ]
+  },
+  "slices": {
+    "dimension=count": {
+      "episodes_run": 25,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 1032,
+      "E": 25,
+      "N": 1032,
+      "TP": 25,
+      "TN": 1007,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.1331922509390485
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.1331922509390485
+      ]
+    },
+    "dimension=length": {
+      "episodes_run": 25,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 1722,
+      "E": 25,
+      "N": 1722,
+      "TP": 25,
+      "TN": 1697,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.1331922509390485
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.1331922509390485
+      ]
+    },
+    "dimension=mass": {
+      "episodes_run": 25,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 1854,
+      "E": 25,
+      "N": 1854,
+      "TP": 25,
+      "TN": 1829,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.1331922509390485
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.1331922509390485
+      ]
+    },
+    "dimension=volume": {
+      "episodes_run": 25,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 936,
+      "E": 25,
+      "N": 936,
+      "TP": 25,
+      "TN": 911,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.1331922509390485
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.1331922509390485
+      ]
+    },
+    "objects=3": {
+      "episodes_run": 28,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 168,
+      "E": 28,
+      "N": 168,
+      "TP": 28,
+      "TN": 140,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.12064330476584562
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.12064330476584562
+      ]
+    },
+    "objects=4": {
+      "episodes_run": 34,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 816,
+      "E": 34,
+      "N": 816,
+      "TP": 34,
+      "TN": 782,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.10151455415332376
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.10151455415332376
+      ]
+    },
+    "objects=5": {
+      "episodes_run": 38,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 4560,
+      "E": 38,
+      "N": 4560,
+      "TP": 38,
+      "TN": 4522,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.09180986822558396
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.09180986822558396
+      ]
+    },
+    "units=unitless": {
+      "episodes_run": 25,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 1032,
+      "E": 25,
+      "N": 1032,
+      "TP": 25,
+      "TN": 1007,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.1331922509390485
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.1331922509390485
+      ]
+    },
+    "objects=3,units=unitless": {
+      "episodes_run": 8,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 48,
+      "E": 8,
+      "N": 48,
+      "TP": 8,
+      "TN": 40,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.32440756488388023
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.32440756488388023
+      ]
+    },
+    "objects=4,units=unitless": {
+      "episodes_run": 11,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 264,
+      "E": 11,
+      "N": 264,
+      "TP": 11,
+      "TN": 253,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.2588329669680317
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.2588329669680317
+      ]
+    },
+    "objects=5,units=unitless": {
+      "episodes_run": 6,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 720,
+      "E": 6,
+      "N": 720,
+      "TP": 6,
+      "TN": 714,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.39033428790216534
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.39033428790216534
+      ]
+    },
+    "units=single-unit": {
+      "episodes_run": 3,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 150,
+      "E": 3,
+      "N": 150,
+      "TP": 3,
+      "TN": 147,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.5614970317550455
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.5614970317550455
+      ]
+    },
+    "objects=3,units=single-unit": {
+      "episodes_run": 1,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 6,
+      "E": 1,
+      "N": 6,
+      "TP": 1,
+      "TN": 5,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.7934506856227626
+      ]
+    },
+    "objects=4,units=single-unit": {
+      "episodes_run": 1,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 24,
+      "E": 1,
+      "N": 24,
+      "TP": 1,
+      "TN": 23,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.7934506856227626
+      ]
+    },
+    "objects=5,units=single-unit": {
+      "episodes_run": 1,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 120,
+      "E": 1,
+      "N": 120,
+      "TP": 1,
+      "TN": 119,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.7934506856227626
+      ]
+    },
+    "units=mixed-units": {
+      "episodes_run": 72,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 4362,
+      "E": 72,
+      "N": 4362,
+      "TP": 72,
+      "TN": 4290,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.05065117259645781
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.05065117259645781
+      ]
+    },
+    "objects=3,units=mixed-units": {
+      "episodes_run": 19,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 114,
+      "E": 19,
+      "N": 114,
+      "TP": 19,
+      "TN": 95,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.16817922405261626
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.16817922405261626
+      ]
+    },
+    "objects=4,units=mixed-units": {
+      "episodes_run": 22,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 528,
+      "E": 22,
+      "N": 528,
+      "TP": 22,
+      "TN": 506,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.14865487460862087
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.14865487460862087
+      ]
+    },
+    "objects=5,units=mixed-units": {
+      "episodes_run": 31,
+      "episodes_with_ties": 0,
+      "episodes_mixed_dimensions": 0,
+      "permutations_run": 3720,
+      "E": 31,
+      "N": 3720,
+      "TP": 31,
+      "TN": 3689,
+      "FP": 0,
+      "FN": 0,
+      "disagreement_rate": 0.0,
+      "fp_per_permutation": 0.0,
+      "fn_per_permutation": 0.0,
+      "false_negative_rate": 0.0,
+      "false_negative_rate_wilson95": [
+        0.0,
+        0.11025539546043596
+      ],
+      "E_error": 0,
+      "episode_error_rate": 0.0,
+      "episode_error_rate_wilson95": [
+        0.0,
+        0.11025539546043596
+      ]
+    }
+  },
+  "steps_executed": 14376,
+  "elapsed_seconds": 6.476784400000042
+}
