@@ -17,6 +17,7 @@
   "error_position_cases_verified": 300,
   "manual_review_sample_automatically_checked": 33,
   "manual_review_status_counts": {
-    "pending": 33
+    "match": 9,
+    "pending": 24
   }
 }
