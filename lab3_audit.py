@@ -3,6 +3,7 @@
 import argparse
 import csv
 from collections import Counter, defaultdict
+from contextlib import contextmanager
 from fractions import Fraction
 import hashlib
 import json
@@ -12,6 +13,10 @@ import re
 
 
 ROOT = Path(__file__).resolve().parent
+TEXTWORLD_VERSION = "1.1.0"
+SORTING_GAME = "sorting"
+SORTING_FOLD = "test"
+SORTING_STEP_LIMIT = 20
 ANNOTATORS = ("A1", "A2", "A3", "A4")
 ANNOTATION_FIELDS = ("id", "annotator", "label", "order", "instruction_version", "elapsed_seconds")
 PROBE_FIELDS = ("probe", "n", "metric", "value", "interpretation")
@@ -71,6 +76,10 @@ def proxy_verdict(obj, numeric_only=False):
         raise ValueError("Proposed order must contain every object exactly once")
     describe(items)
     values = [parse_item(item)[0 if numeric_only else 3] for item in order]
+    return order_verdict(values)
+
+
+def order_verdict(values):
     return "CORRECT" if all(a <= b for a, b in zip(values, values[1:])) else "INCORRECT"
 
 
@@ -191,10 +200,17 @@ def validate_slice(objects):
         proxy_verdict(obj)
 
 
+def reset_sorting(env, seed):
+    return env.reset(seed=seed, gameFold=SORTING_FOLD, gameName=SORTING_GAME, generateGoldPath=False)
+
+
+def sorting_items(info):
+    return [action.removeprefix("take ") for action in info["validActions"] if action.startswith("take ")]
+
+
 def run_candidate(env, obj):
-    observation, info = env.reset(seed=obj["seed"], gameFold="test", gameName="sorting", generateGoldPath=False)
-    available = [action.removeprefix("take ") for action in info["validActions"] if action.startswith("take ")]
-    if Counter(available) != Counter(obj["items"]):
+    _, info = reset_sorting(env, obj["seed"])
+    if Counter(sorting_items(info)) != Counter(obj["items"]):
         raise RuntimeError(f"Source objects differ from live environment for {obj['id']}")
     trace = []
     for item in obj["proposed_order"]:
@@ -213,8 +229,8 @@ def run_candidate(env, obj):
                     return "CORRECT", trace
                 if info.get("taskfailure", False):
                     return "INCORRECT", trace
-                raise RuntimeError("Termination without success/failure; not an evaluator verdict")
-    raise RuntimeError("Candidate did not terminate; not an evaluator verdict")
+                raise RuntimeError(f"Termination without success/failure for {obj['id']}")
+    raise RuntimeError(f"Candidate did not terminate: {obj['id']}")
 
 
 def build_probes(objects, verdicts):
@@ -236,11 +252,28 @@ def build_probes(objects, verdicts):
     return rows
 
 
-def score(root, private_dir):
-    from importlib.metadata import version
-    if version("textworld-express") != "1.1.0":
-        raise RuntimeError("Install textworld-express==1.1.0")
+@contextmanager
+def sorting_environment():
+    from importlib.metadata import PackageNotFoundError, version
+    try:
+        installed = version("textworld-express")
+    except PackageNotFoundError:
+        installed = None
+    if installed != TEXTWORLD_VERSION:
+        raise RuntimeError(f"Install textworld-express=={TEXTWORLD_VERSION} from requirements-lab3.txt")
     from textworld_express import TextWorldExpressEnv
+
+    env = TextWorldExpressEnv(envStepLimit=SORTING_STEP_LIMIT)
+    try:
+        yield env
+    finally:
+        env.close()
+        # Version 1.1.0 also closes from __del__. Wait for Java to exit so that
+        # its repeated cleanup cannot race with a second write to process stdin.
+        env._gateway.java_process.wait(timeout=10)
+
+
+def score(root, private_dir):
     private_dir = private_dir.resolve()
     if private_dir.is_relative_to(root.resolve()):
         raise ValueError("Machine outputs must be stored outside the shared repository")
@@ -250,24 +283,18 @@ def score(root, private_dir):
             raise FileExistsError("Private outputs already exist; choose a new directory")
     objects = read_jsonl(root / "audit/slice.jsonl")
     validate_slice(objects)
-    env = TextWorldExpressEnv(envStepLimit=20)
     verdicts, traces = {}, []
-    try:
+    with sorting_environment() as env:
         for obj in objects:
             verdict, trace = run_candidate(env, obj)
             verdicts[obj["id"]] = verdict
             traces.extend(trace)
-    finally:
-        env.close()
-        # Version 1.1.0 also closes from __del__. Wait for Java to exit so that
-        # its repeated cleanup cannot race with a second write to process stdin.
-        env._gateway.java_process.wait(timeout=10)
     write_jsonl(private_dir / "scorer.jsonl", [{"id": obj["id"], "verdict": verdicts[obj["id"]]} for obj in objects])
     write_csv(private_dir / "probe_results.csv", PROBE_FIELDS, build_probes(objects, verdicts))
     write_csv(private_dir / "traces.csv", tuple(traces[0]), traces)
     provenance = {
-        "package": "textworld-express==1.1.0", "game": "sorting", "fold": "test",
-        "envStepLimit": 20, "generateGoldPath": False, "objects": len(objects),
+        "package": f"textworld-express=={TEXTWORLD_VERSION}", "game": SORTING_GAME, "fold": SORTING_FOLD,
+        "envStepLimit": SORTING_STEP_LIMIT, "generateGoldPath": False, "objects": len(objects),
         "slice_sha256": hashlib.sha256((root / "audit/slice.jsonl").read_bytes()).hexdigest(),
         "stop_at_first_done": True, "human_annotation_status": "pending",
     }
