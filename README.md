@@ -13,7 +13,7 @@
 
 ## Материалы к защите
 
-- [Презентация в PDF](output/pdf/K02_Sorting_Defense.pdf) · [PowerPoint с заметками](output/pptx/K02_Sorting_Defense.pptx) · [Текст выступления по слайдам](docs/defense_speech.md)
+- [Презентация в PDF](output/pdf/K02_Sorting_Defense.pdf) · [PowerPoint](output/pptx/K02_Sorting_Defense.pptx)
 - [Отчет в PDF](output/pdf/K02_Sorting_Report.pdf) · [Отчет на GitHub](docs/final_report.md) · [Вклад участников](docs/contributions.md)
 - [Сверка 33 задач](docs/manual_proxy_review.csv) · [Сводка автоматической проверки](results/final_verification.json)
 
