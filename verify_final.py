@@ -123,20 +123,43 @@ def verify_position(run, reference, orders):
     return len(rows)
 
 
-def main():
+def verify_manual(rows, run, reference):
+    episodes = {row["seed"]: row for row in read_jsonl(run / "episodes.jsonl")}
+    groups = defaultdict(list)
+    for seed, episode in episodes.items():
+        groups[len(episode["items"]), episode["units_kind"]].append(seed)
+    sample = sorted(seed for group in groups.values() for seed in sorted(group)[:5])
+    require(sorted(int(row["seed"]) for row in rows) == sample, "Review sample differs")
+
+    for row in rows:
+        seed = int(row["seed"])
+        episode = episodes[seed]
+        items = episode["items"]
+        error = f"Manual review differs for seed {seed}"
+        require(sorted(json.loads(row["source_objects"])) == sorted(items), error)
+        require(int(row["object_count"]) == len(items) and row["units_kind"] == episode["units_kind"], error)
+        require([row["human_dimension"]] == episode["dimensions"], error)
+        require(row["reviewer"].strip() and row["reviewed_at"].strip() and row["status"] == "match", error)
+        # В таблице указаны миллиграммы, миллиметры, миллилитры или штуки
+        scale = 1 if episode["dimensions"] == ["count"] else 1000
+        expected = {item: values(item)[1] * scale for item in items}
+        for source in ("human", "proxy"):
+            require(json.loads(row[f"{source}_normalized_values"]) == expected, error)
+            require(tuple(json.loads(row[f"{source}_order"])) == reference[seed], error)
+
+
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("full_run", type=Path)
     parser.add_argument("numeric_run", type=Path)
     parser.add_argument("position_run", type=Path)
     parser.add_argument("--output", type=Path)
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     reference, orders, totals = verify_full_run(args.full_run)
     p3_results = json.loads((ROOT / "results/p3_human_agreement.json").read_text(encoding="utf-8"))
     require(analyze(ROOT / "audit") == p3_results, "Human agreement did not reproduce")
     manual = read_csv(ROOT / "docs/manual_proxy_review.csv")
-    for row in manual:
-        ordered = tuple(sorted(json.loads(row["source_objects"]), key=lambda item: values(item)[1]))
-        require(ordered == reference[int(row["seed"])], f"Review sample differs for seed {row['seed']}")
+    verify_manual(manual, args.full_run, reference)
     result = {
         "full_audit": {"episodes": len(reference), **totals},
         "p3_results_reproduced": True,

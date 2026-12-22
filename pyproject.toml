@@ -1,7 +1,7 @@
 [project]
 name = "project"
 version = "0.1.0"
-description = "Add your description here"
+description = "K02 audit of TextWorldExpress Sorting"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
@@ -11,5 +11,5 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-py-modules = ["main", "lab3_audit", "sorting_audit"]
+py-modules = ["main", "verify_final", "p3_agreement", "lab3_audit", "sorting_audit"]
 packages = ["numeric_only_test"]
