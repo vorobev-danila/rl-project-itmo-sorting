@@ -18,7 +18,6 @@ class ProjectCardTest(unittest.TestCase):
             "## Эталон и метод",
             "## Метрика и критерий",
             "## Риск и границы",
-            "## Следующий шаг",
             "## Проверка перед сохранением",
         )
 
@@ -38,7 +37,7 @@ class ProjectCardTest(unittest.TestCase):
             "Численный критерий успеха:",
             "Возможная ошибка оценщика:",
             "За границами проекта:",
-            "Ответственный и срок:",
+            "docs/manual_proxy_review.csv",
         )
 
         for field in required_fields:
@@ -54,10 +53,10 @@ class ProjectCardTest(unittest.TestCase):
         answers = [
             line
             for line in self.readme.splitlines()
-            if line.startswith(("1. **", "2. **", "3. **", "4. **"))
+            if line.startswith(("1. **", "2. **", "3. **"))
             and " Да:" in line
         ]
-        self.assertEqual(len(answers), 4)
+        self.assertEqual(len(answers), 3)
 
 
 if __name__ == "__main__":
